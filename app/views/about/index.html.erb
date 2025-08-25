@@ -1,0 +1,58 @@
+<div class="conainer-fluid bg-dark text-light py-5">
+  <div class="container text-center">
+    <h1 class="display-4 fw-bold">Hello! and welcome to my page!</h1>
+  </div>
+</div>
+
+<div class="container my-5">
+  <div class="row g-4">
+    <div class="col-md-4 text-center">
+      <%= image_tag "unnamed.jpg", class: "img-fluid rounded-circle shadow mb-3 border bordder-3 border-primary" %>
+
+      <h4 class="text-primary mt-4">Skills</h4>
+      <table class="table table-dark table-striped table-sm shadow-sm rounded">
+        <thead>
+          <tr>
+            <th>Skill</th>
+            <th>Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Python</td><td>Advanced</td></tr>
+          <tr><td>C++</td><td>Advanced</td></tr>
+          <tr><td>JavaScript</td><td>Basic/Advanced</td></tr>
+          <tr><td>Git</td><td>Basic</td></tr>
+          <tr><td>SQL</td><td>Basic/Advanced</td></tr>
+          <tr><td>English</td><td>Advanced</td></tr>
+          <tr><td>Spanish</td><td>Native</td></tr>
+        </tbody>
+      </table>
+    </div>
+    
+    <div class="col-md-8">
+      <div class="card bg-dark text-light border-light shadow-lg mb-4">
+        <div class="card-body">
+          <h4 class="card-title text-primary mb-3">About Me</h4>
+          <p><strong>Name:</strong> Lucas Nestler</p>
+          <p><strong>Year of University Enrollment:</strong> 2023</p>
+          <p><%= link_to "Github", "https://github.com/LucasNestler" %>
+        </div>
+      </div>
+    
+      <div class="card bg-dark text-light border-light shadow-lg">
+        <div class="card-body">
+          <h4 class="card-title text-primary mb-3">Summary</h4>
+          <p>
+            Hi I'm Lucas and I love computers, I started programming when I was 13 years old, I started making 
+            really simple games in an engine called GameMaker 2, then when I was 16 I started learning Cybersecurity
+            with a page named <%= link_to "TryHackMe", "https://tryhackme.com/" %>. I learned the basics, and began using linux, 
+            after that I started making small projects for different things, like a pathfinding algorithm, a chess 
+            game, an emulator for the chip8, and a few others. I also worked at a lab company as a programmer, where 
+            I was a fullstack developer and built an inventory management web app. One of my biggest recent projects 
+            was a platformer game engine that I developed entirely with C++.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
